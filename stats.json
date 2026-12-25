@@ -1,6 +1,6 @@
 {
- "followers": 171202,
- "gain": 22,
+ "followers": 171223,
+ "gain": 43,
  "since": null,
  "days": [
   {
@@ -32,7 +32,7 @@
  "reels": [
   {
    "title": "Reel",
-   "views": 4,
+   "views": 95,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -42,9 +42,9 @@
   },
   {
    "title": "AI wedding",
-   "views": 260595,
-   "likes": 10585,
-   "comments": 224,
+   "views": 262983,
+   "likes": 10705,
+   "comments": 225,
    "shares": 18501,
    "url": "https://www.instagram.com/reel/DhVP7HQI0-m/",
    "posted": "2026-12-24T13:13:40+00:00",
@@ -52,8 +52,8 @@
   },
   {
    "title": "Humanoid Robots",
-   "views": 142905,
-   "likes": 6987,
+   "views": 142981,
+   "likes": 6991,
    "comments": 102,
    "shares": 5235,
    "url": "https://www.instagram.com/reel/DhS41XBIOZN/",
@@ -62,8 +62,8 @@
   },
   {
    "title": "AI Builds AI",
-   "views": 869566,
-   "likes": 46458,
+   "views": 869752,
+   "likes": 46466,
    "comments": 354,
    "shares": 33372,
    "url": "https://www.instagram.com/reel/DhQLnc5oQFX/",
@@ -72,7 +72,7 @@
   },
   {
    "title": "I am really grateful to all my followers and viewers",
-   "views": 22616,
+   "views": 22623,
    "likes": 187,
    "comments": 20,
    "shares": 1,
@@ -82,8 +82,8 @@
   },
   {
    "title": "AI Risks",
-   "views": 4599246,
-   "likes": 195530,
+   "views": 4599457,
+   "likes": 195536,
    "comments": 967,
    "shares": 292109,
    "url": "https://www.instagram.com/reel/DhOBFgvIfX1/",
@@ -92,8 +92,8 @@
   },
   {
    "title": "Which AI update worried you most last week?",
-   "views": 2011706,
-   "likes": 100212,
+   "views": 2011884,
+   "likes": 100222,
    "comments": 953,
    "shares": 179093,
    "url": "https://www.instagram.com/reel/DhKl-_8o9Jc/",
@@ -102,9 +102,9 @@
   },
   {
    "title": "Learn AI",
-   "views": 118637,
+   "views": 118669,
    "likes": 3316,
-   "comments": 3830,
+   "comments": 3832,
    "shares": 2544,
    "url": "https://www.instagram.com/reel/DhIBKU8ovx8/",
    "posted": "2026-12-19T09:43:57+00:00",
@@ -113,8 +113,8 @@
  ],
  "best": {
   "title": "AI Risks",
-  "views": 4599246,
-  "likes": 195530,
+  "views": 4599457,
+  "likes": 195536,
   "comments": 967,
   "shares": 292109,
   "url": "https://www.instagram.com/reel/DhOBFgvIfX1/",
@@ -123,7 +123,7 @@
  },
  "week": {
   "reels": 10,
-  "views": 8198695
+  "views": 8201910
  },
- "at": "2026-12-25T00:15:05+00:00"
+ "at": "2026-12-25T00:30:09+00:00"
 }
