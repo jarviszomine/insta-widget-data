@@ -1,12 +1,8 @@
 {
- "followers": 176734,
- "gain": 5554,
+ "followers": 176736,
+ "gain": 0,
  "since": null,
  "days": [
-  {
-   "day": "2026-12-19",
-   "gain": 1582
-  },
   {
    "day": "2026-12-20",
    "gain": 8917
@@ -26,6 +22,10 @@
   {
    "day": "2026-12-24",
    "gain": 8537
+  },
+  {
+   "day": "2026-12-25",
+   "gain": 5556
   }
  ],
  "photo": "1e526625b8s",
@@ -42,7 +42,7 @@
   },
   {
    "title": "Reel",
-   "views": 3511,
+   "views": 3513,
    "likes": 82,
    "comments": 2,
    "shares": 80,
@@ -52,7 +52,7 @@
   },
   {
    "title": "Kardashevscale",
-   "views": 34402,
+   "views": 34423,
    "likes": 1000,
    "comments": 80,
    "shares": 375,
@@ -62,8 +62,8 @@
   },
   {
    "title": "AI wedding",
-   "views": 643793,
-   "likes": 27013,
+   "views": 643832,
+   "likes": 27014,
    "comments": 395,
    "shares": 43866,
    "url": "https://www.instagram.com/reel/DhVP7HQI0-m/",
@@ -72,7 +72,7 @@
   },
   {
    "title": "Humanoid Robots",
-   "views": 156266,
+   "views": 156276,
    "likes": 7706,
    "comments": 113,
    "shares": 5720,
@@ -82,8 +82,8 @@
   },
   {
    "title": "AI Builds AI",
-   "views": 917544,
-   "likes": 49107,
+   "views": 917571,
+   "likes": 49108,
    "comments": 372,
    "shares": 35415,
    "url": "https://www.instagram.com/reel/DhQLnc5oQFX/",
@@ -92,7 +92,7 @@
   },
   {
    "title": "I am really grateful to all my followers and viewers",
-   "views": 23788,
+   "views": 23792,
    "likes": 194,
    "comments": 20,
    "shares": 3,
@@ -102,8 +102,8 @@
   },
   {
    "title": "AI Risks",
-   "views": 4646497,
-   "likes": 197222,
+   "views": 4646513,
+   "likes": 197223,
    "comments": 972,
    "shares": 294284,
    "url": "https://www.instagram.com/reel/DhOBFgvIfX1/",
@@ -113,8 +113,8 @@
  ],
  "best": {
   "title": "AI Risks",
-  "views": 4646497,
-  "likes": 197222,
+  "views": 4646513,
+  "likes": 197223,
   "comments": 972,
   "shares": 294284,
   "url": "https://www.instagram.com/reel/DhOBFgvIfX1/",
@@ -123,7 +123,7 @@
  },
  "week": {
   "reels": 10,
-  "views": 8621422
+  "views": 8621567
  },
- "at": "2026-12-25T23:57:06+00:00"
+ "at": "2026-12-26T00:00:00+00:00"
 }
