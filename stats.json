@@ -1,6 +1,6 @@
 {
- "followers": 180784,
- "gain": 4048,
+ "followers": 180806,
+ "gain": 4070,
  "since": null,
  "days": [
   {
@@ -32,10 +32,10 @@
  "reels": [
   {
    "title": "AI Agents",
-   "views": 8227,
-   "likes": 222,
+   "views": 8309,
+   "likes": 224,
    "comments": 4,
-   "shares": 51,
+   "shares": 82,
    "url": "https://www.instagram.com/reel/Dha0imWIz94/",
    "posted": "2026-12-26T16:53:10+00:00",
    "thumb": "t/18083850743729409.jpg"
@@ -52,17 +52,17 @@
   },
   {
    "title": "Responsible AI",
-   "views": 108976,
-   "likes": 2133,
+   "views": 110105,
+   "likes": 2153,
    "comments": 26,
-   "shares": 3410,
+   "shares": 4197,
    "url": "https://www.instagram.com/reel/DhalUCZIpL9/",
    "posted": "2026-12-26T14:56:01+00:00",
    "thumb": "t/18225793288342205.jpg"
   },
   {
    "title": "Reel",
-   "views": 11673,
+   "views": 11681,
    "likes": 290,
    "comments": 110,
    "shares": 123,
@@ -72,9 +72,9 @@
   },
   {
    "title": "AI Agents",
-   "views": 68929,
-   "likes": 2558,
-   "comments": 1242,
+   "views": 69378,
+   "likes": 2573,
+   "comments": 1251,
    "shares": 842,
    "url": "https://www.instagram.com/reel/DhaMMUTIaWf/",
    "posted": "2026-12-26T11:08:16+00:00",
@@ -82,7 +82,7 @@
   },
   {
    "title": "Kardashevscale",
-   "views": 45778,
+   "views": 45794,
    "likes": 1318,
    "comments": 91,
    "shares": 505,
@@ -92,8 +92,8 @@
   },
   {
    "title": "AI wedding",
-   "views": 691739,
-   "likes": 28876,
+   "views": 691848,
+   "likes": 28878,
    "comments": 428,
    "shares": 47174,
    "url": "https://www.instagram.com/reel/DhVP7HQI0-m/",
@@ -102,8 +102,8 @@
   },
   {
    "title": "Humanoid Robots",
-   "views": 164332,
-   "likes": 8133,
+   "views": 164362,
+   "likes": 8135,
    "comments": 119,
    "shares": 5975,
    "url": "https://www.instagram.com/reel/DhS41XBIOZN/",
@@ -113,8 +113,8 @@
  ],
  "best": {
   "title": "AI Risks",
-  "views": 4670817,
-  "likes": 198049,
+  "views": 4670893,
+  "likes": 198050,
   "comments": 975,
   "shares": 295235,
   "url": "https://www.instagram.com/reel/DhOBFgvIfX1/",
@@ -123,7 +123,7 @@
  },
  "week": {
   "reels": 12,
-  "views": 8873043
+  "views": 8875363
  },
- "at": "2026-12-26T20:49:24+00:00"
+ "at": "2026-12-26T21:04:27+00:00"
 }
