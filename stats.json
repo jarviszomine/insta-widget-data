@@ -1,6 +1,6 @@
 {
- "followers": 178050,
- "gain": 1314,
+ "followers": 178079,
+ "gain": 1343,
  "since": null,
  "days": [
   {
@@ -31,29 +31,9 @@
  "photo": "1e526625b8s",
  "reels": [
   {
-   "title": "Reel",
-   "views": 145,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "url": "https://www.instagram.com/reel/DhYMglRR4e3/",
-   "posted": "2026-12-25T16:22:55+00:00",
-   "thumb": "t/18141737065641704.jpg"
-  },
-  {
-   "title": "Reel",
-   "views": 4381,
-   "likes": 118,
-   "comments": 4,
-   "shares": 85,
-   "url": "https://www.instagram.com/reel/DhXwb_4RK7C/",
-   "posted": "2026-12-25T12:20:01+00:00",
-   "thumb": "t/18122302430008113.jpg"
-  },
-  {
    "title": "Kardashevscale",
-   "views": 41926,
-   "likes": 1232,
+   "views": 42100,
+   "likes": 1234,
    "comments": 90,
    "shares": 468,
    "url": "https://www.instagram.com/reel/DhXYaWgIznz/",
@@ -62,8 +42,8 @@
   },
   {
    "title": "AI wedding",
-   "views": 665844,
-   "likes": 27936,
+   "views": 666520,
+   "likes": 27960,
    "comments": 418,
    "shares": 45608,
    "url": "https://www.instagram.com/reel/DhVP7HQI0-m/",
@@ -72,8 +52,8 @@
   },
   {
    "title": "Humanoid Robots",
-   "views": 159505,
-   "likes": 7875,
+   "views": 159580,
+   "likes": 7878,
    "comments": 115,
    "shares": 5836,
    "url": "https://www.instagram.com/reel/DhS41XBIOZN/",
@@ -82,9 +62,9 @@
   },
   {
    "title": "AI Builds AI",
-   "views": 931142,
-   "likes": 49905,
-   "comments": 375,
+   "views": 931530,
+   "likes": 49931,
+   "comments": 376,
    "shares": 35992,
    "url": "https://www.instagram.com/reel/DhQLnc5oQFX/",
    "posted": "2026-12-22T13:47:43+00:00",
@@ -92,7 +72,7 @@
   },
   {
    "title": "I am really grateful to all my followers and viewers",
-   "views": 24145,
+   "views": 24157,
    "likes": 195,
    "comments": 20,
    "shares": 3,
@@ -102,19 +82,39 @@
   },
   {
    "title": "AI Risks",
-   "views": 4656180,
-   "likes": 197574,
+   "views": 4656515,
+   "likes": 197586,
    "comments": 972,
    "shares": 294642,
    "url": "https://www.instagram.com/reel/DhOBFgvIfX1/",
    "posted": "2026-12-21T17:34:42+00:00",
    "thumb": "t/18114406889228793.jpg"
+  },
+  {
+   "title": "Which AI update worried you most last week?",
+   "views": 2087681,
+   "likes": 104529,
+   "comments": 982,
+   "shares": 185849,
+   "url": "https://www.instagram.com/reel/DhKl-_8o9Jc/",
+   "posted": "2026-12-20T09:45:26+00:00",
+   "thumb": "t/18136562140752014.jpg"
+  },
+  {
+   "title": "Learn AI",
+   "views": 128092,
+   "likes": 3641,
+   "comments": 4133,
+   "shares": 2735,
+   "url": "https://www.instagram.com/reel/DhIBKU8ovx8/",
+   "posted": "2026-12-19T09:43:57+00:00",
+   "thumb": "t/18086960027341581.jpg"
   }
  ],
  "best": {
   "title": "AI Risks",
-  "views": 4656180,
-  "likes": 197574,
+  "views": 4656515,
+  "likes": 197586,
   "comments": 972,
   "shares": 294642,
   "url": "https://www.instagram.com/reel/DhOBFgvIfX1/",
@@ -122,8 +122,8 @@
   "thumb": "t/18114406889228793.jpg"
  },
  "week": {
-  "reels": 10,
-  "views": 8698340
+  "reels": 8,
+  "views": 8696175
  },
- "at": "2026-12-26T08:01:36+00:00"
+ "at": "2026-12-26T08:16:39+00:00"
 }
