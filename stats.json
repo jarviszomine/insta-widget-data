@@ -1,6 +1,6 @@
 {
- "followers": 188222,
- "gain": 7205,
+ "followers": 188290,
+ "gain": 7273,
  "since": null,
  "days": [
   {
@@ -32,9 +32,9 @@
  "reels": [
   {
    "title": "Earn With AI",
-   "views": 177221,
-   "likes": 5132,
-   "comments": 1653,
+   "views": 179199,
+   "likes": 5199,
+   "comments": 1673,
    "shares": 3098,
    "url": "https://www.instagram.com/reel/DhcvyX4xpCN/",
    "posted": "2026-12-27T11:06:35+00:00",
@@ -42,38 +42,18 @@
   },
   {
    "title": "AI Agents",
-   "views": 190,
-   "likes": 4,
-   "comments": 0,
-   "shares": 2,
-   "url": "https://www.instagram.com/reel/DhbQXGxReTg/",
-   "posted": "2026-12-26T21:46:37+00:00",
-   "thumb": "t/17878359510601669.jpg"
-  },
-  {
-   "title": "AI Agents",
-   "views": 17341,
+   "views": 17347,
    "likes": 469,
    "comments": 6,
-   "shares": 211,
+   "shares": 213,
    "url": "https://www.instagram.com/reel/Dha0imWIz94/",
    "posted": "2026-12-26T16:53:10+00:00",
    "thumb": "t/18083850743729409.jpg"
   },
   {
-   "title": "Reel",
-   "views": 1360,
-   "likes": 3,
-   "comments": 0,
-   "shares": 0,
-   "url": "https://www.instagram.com/reel/DhatCFuIXzM/",
-   "posted": "2026-12-26T15:44:54+00:00",
-   "thumb": "t/17904149790398920.jpg"
-  },
-  {
    "title": "Responsible AI",
-   "views": 336450,
-   "likes": 5483,
+   "views": 336733,
+   "likes": 5487,
    "comments": 38,
    "shares": 11434,
    "url": "https://www.instagram.com/reel/DhalUCZIpL9/",
@@ -82,7 +62,7 @@
   },
   {
    "title": "Reel",
-   "views": 13049,
+   "views": 13050,
    "likes": 329,
    "comments": 137,
    "shares": 143,
@@ -92,38 +72,58 @@
   },
   {
    "title": "AI Agents",
-   "views": 128375,
-   "likes": 4469,
-   "comments": 2254,
-   "shares": 1938,
+   "views": 128527,
+   "likes": 4476,
+   "comments": 2258,
+   "shares": 1989,
    "url": "https://www.instagram.com/reel/DhaMMUTIaWf/",
    "posted": "2026-12-26T11:08:16+00:00",
    "thumb": "t/18148529314611396.jpg"
   },
   {
    "title": "Kardashevscale",
-   "views": 50591,
-   "likes": 1428,
+   "views": 50628,
+   "likes": 1429,
    "comments": 100,
    "shares": 535,
    "url": "https://www.instagram.com/reel/DhXYaWgIznz/",
    "posted": "2026-12-25T08:50:03+00:00",
    "thumb": "t/18657771877024829.jpg"
+  },
+  {
+   "title": "AI wedding",
+   "views": 721972,
+   "likes": 29909,
+   "comments": 437,
+   "shares": 48835,
+   "url": "https://www.instagram.com/reel/DhVP7HQI0-m/",
+   "posted": "2026-12-24T13:13:40+00:00",
+   "thumb": "t/18032786471696812.jpg"
+  },
+  {
+   "title": "Humanoid Robots",
+   "views": 175695,
+   "likes": 8723,
+   "comments": 126,
+   "shares": 6414,
+   "url": "https://www.instagram.com/reel/DhS41XBIOZN/",
+   "posted": "2026-12-23T15:13:17+00:00",
+   "thumb": "t/18140385265823189.jpg"
   }
  ],
  "best": {
   "title": "AI Risks",
-  "views": 4690750,
-  "likes": 198743,
+  "views": 4690859,
+  "likes": 198747,
   "comments": 973,
-  "shares": 295975,
+  "shares": 296008,
   "url": "https://www.instagram.com/reel/DhOBFgvIfX1/",
   "posted": "2026-12-21T17:34:42+00:00",
   "thumb": "t/18114406889228793.jpg"
  },
  "week": {
-  "reels": 13,
-  "views": 7335048
+  "reels": 11,
+  "views": 7336517
  },
- "at": "2026-12-27T19:48:55+00:00"
+ "at": "2026-12-27T20:03:58+00:00"
 }
