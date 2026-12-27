@@ -1,12 +1,8 @@
 {
- "followers": 181010,
- "gain": 4274,
+ "followers": 181017,
+ "gain": 0,
  "since": null,
  "days": [
-  {
-   "day": "2026-12-20",
-   "gain": 8917
-  },
   {
    "day": "2026-12-21",
    "gain": 16409
@@ -26,6 +22,10 @@
   {
    "day": "2026-12-25",
    "gain": 5556
+  },
+  {
+   "day": "2026-12-26",
+   "gain": 4281
   }
  ],
  "photo": "1e526625b8s",
@@ -42,8 +42,8 @@
   },
   {
    "title": "AI Agents",
-   "views": 8896,
-   "likes": 240,
+   "views": 8924,
+   "likes": 241,
    "comments": 4,
    "shares": 98,
    "url": "https://www.instagram.com/reel/Dha0imWIz94/",
@@ -62,8 +62,8 @@
   },
   {
    "title": "Responsible AI",
-   "views": 118527,
-   "likes": 2283,
+   "views": 118948,
+   "likes": 2293,
    "comments": 27,
    "shares": 4413,
    "url": "https://www.instagram.com/reel/DhalUCZIpL9/",
@@ -72,7 +72,7 @@
   },
   {
    "title": "Reel",
-   "views": 11796,
+   "views": 11806,
    "likes": 297,
    "comments": 113,
    "shares": 125,
@@ -82,9 +82,9 @@
   },
   {
    "title": "AI Agents",
-   "views": 73214,
-   "likes": 2693,
-   "comments": 1306,
+   "views": 73440,
+   "likes": 2701,
+   "comments": 1308,
    "shares": 965,
    "url": "https://www.instagram.com/reel/DhaMMUTIaWf/",
    "posted": "2026-12-26T11:08:16+00:00",
@@ -92,7 +92,7 @@
   },
   {
    "title": "Kardashevscale",
-   "views": 45944,
+   "views": 45949,
    "likes": 1318,
    "comments": 91,
    "shares": 505,
@@ -102,8 +102,8 @@
   },
   {
    "title": "AI wedding",
-   "views": 692775,
-   "likes": 28913,
+   "views": 692847,
+   "likes": 28917,
    "comments": 429,
    "shares": 47221,
    "url": "https://www.instagram.com/reel/DhVP7HQI0-m/",
@@ -113,8 +113,8 @@
  ],
  "best": {
   "title": "AI Risks",
-  "views": 4671531,
-  "likes": 198060,
+  "views": 4671593,
+  "likes": 198064,
   "comments": 975,
   "shares": 295288,
   "url": "https://www.instagram.com/reel/DhOBFgvIfX1/",
@@ -123,7 +123,7 @@
  },
  "week": {
   "reels": 13,
-  "views": 8893291
+  "views": 8894267
  },
- "at": "2026-12-26T23:50:00+00:00"
+ "at": "2026-12-27T00:00:00+00:00"
 }
