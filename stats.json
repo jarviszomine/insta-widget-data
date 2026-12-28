@@ -1,6 +1,6 @@
 {
- "followers": 193351,
- "gain": 4484,
+ "followers": 193445,
+ "gain": 4578,
  "since": null,
  "days": [
   {
@@ -32,7 +32,7 @@
  "reels": [
   {
    "title": "AI Stylist",
-   "views": 4,
+   "views": 11,
    "likes": 0,
    "comments": 0,
    "shares": 0,
@@ -42,9 +42,9 @@
   },
   {
    "title": "AI Stylist",
-   "views": 17287,
-   "likes": 533,
-   "comments": 239,
+   "views": 21256,
+   "likes": 663,
+   "comments": 310,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DhfWqvVRlUs/",
    "posted": "2026-12-28T11:10:08+00:00",
@@ -52,19 +52,19 @@
   },
   {
    "title": "Earn With AI",
-   "views": 20839,
+   "views": 20904,
    "likes": 297,
    "comments": 138,
-   "shares": 206,
+   "shares": 224,
    "url": "https://www.instagram.com/reel/DhduXRLRZMN/",
    "posted": "2026-12-27T20:09:17+00:00",
    "thumb": "t/18130089667993599.jpg"
   },
   {
    "title": "Earn With AI",
-   "views": 316778,
-   "likes": 8969,
-   "comments": 2787,
+   "views": 318308,
+   "likes": 8996,
+   "comments": 2802,
    "shares": 6171,
    "url": "https://www.instagram.com/reel/DhcvyX4xpCN/",
    "posted": "2026-12-27T11:06:35+00:00",
@@ -72,8 +72,8 @@
   },
   {
    "title": "AI Agents",
-   "views": 17815,
-   "likes": 478,
+   "views": 17822,
+   "likes": 479,
    "comments": 7,
    "shares": 217,
    "url": "https://www.instagram.com/reel/Dha0imWIz94/",
@@ -82,8 +82,8 @@
   },
   {
    "title": "Responsible AI",
-   "views": 362327,
-   "likes": 5872,
+   "views": 362627,
+   "likes": 5876,
    "comments": 41,
    "shares": 12279,
    "url": "https://www.instagram.com/reel/DhalUCZIpL9/",
@@ -92,7 +92,7 @@
   },
   {
    "title": "Reel",
-   "views": 13231,
+   "views": 13235,
    "likes": 334,
    "comments": 142,
    "shares": 144,
@@ -102,9 +102,9 @@
   },
   {
    "title": "AI Agents",
-   "views": 139672,
-   "likes": 4809,
-   "comments": 2465,
+   "views": 139820,
+   "likes": 4814,
+   "comments": 2470,
    "shares": 2168,
    "url": "https://www.instagram.com/reel/DhaMMUTIaWf/",
    "posted": "2026-12-26T11:08:16+00:00",
@@ -113,8 +113,8 @@
  ],
  "best": {
   "title": "AI Risks",
-  "views": 4701685,
-  "likes": 199075,
+  "views": 4701935,
+  "likes": 199082,
   "comments": 975,
   "shares": 296413,
   "url": "https://www.instagram.com/reel/DhOBFgvIfX1/",
@@ -123,7 +123,7 @@
  },
  "week": {
   "reels": 14,
-  "views": 7599570
+  "views": 7606579
  },
- "at": "2026-12-28T12:17:33+00:00"
+ "at": "2026-12-28T12:32:37+00:00"
 }
