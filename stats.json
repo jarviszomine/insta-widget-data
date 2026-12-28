@@ -1,6 +1,6 @@
 {
- "followers": 196563,
- "gain": 7696,
+ "followers": 196612,
+ "gain": 7745,
  "since": null,
  "days": [
   {
@@ -32,19 +32,9 @@
  "reels": [
   {
    "title": "AI Stylist",
-   "views": 33,
-   "likes": 0,
-   "comments": 0,
-   "shares": 0,
-   "url": "https://www.instagram.com/reel/DhfaZYmxOyc/",
-   "posted": "2026-12-28T11:39:49+00:00",
-   "thumb": "t/18106260836533219.jpg"
-  },
-  {
-   "title": "AI Stylist",
-   "views": 163580,
-   "likes": 3648,
-   "comments": 1997,
+   "views": 164895,
+   "likes": 3677,
+   "comments": 2016,
    "shares": 4213,
    "url": "https://www.instagram.com/reel/DhfWqvVRlUs/",
    "posted": "2026-12-28T11:10:08+00:00",
@@ -52,7 +42,7 @@
   },
   {
    "title": "Earn With AI",
-   "views": 23014,
+   "views": 23047,
    "likes": 322,
    "comments": 146,
    "shares": 243,
@@ -62,9 +52,9 @@
   },
   {
    "title": "Earn With AI",
-   "views": 356858,
-   "likes": 10034,
-   "comments": 3140,
+   "views": 357375,
+   "likes": 10040,
+   "comments": 3144,
    "shares": 7123,
    "url": "https://www.instagram.com/reel/DhcvyX4xpCN/",
    "posted": "2026-12-27T11:06:35+00:00",
@@ -72,7 +62,7 @@
   },
   {
    "title": "AI Agents",
-   "views": 18111,
+   "views": 18117,
    "likes": 483,
    "comments": 7,
    "shares": 218,
@@ -82,7 +72,7 @@
   },
   {
    "title": "Responsible AI",
-   "views": 370763,
+   "views": 370861,
    "likes": 5998,
    "comments": 42,
    "shares": 12543,
@@ -92,7 +82,7 @@
   },
   {
    "title": "Reel",
-   "views": 13427,
+   "views": 13428,
    "likes": 339,
    "comments": 146,
    "shares": 146,
@@ -102,19 +92,29 @@
   },
   {
    "title": "AI Agents",
-   "views": 145784,
-   "likes": 4982,
-   "comments": 2557,
+   "views": 145875,
+   "likes": 4985,
+   "comments": 2559,
    "shares": 2223,
    "url": "https://www.instagram.com/reel/DhaMMUTIaWf/",
    "posted": "2026-12-26T11:08:16+00:00",
    "thumb": "t/18148529314611396.jpg"
+  },
+  {
+   "title": "Kardashevscale",
+   "views": 55284,
+   "likes": 1509,
+   "comments": 112,
+   "shares": 584,
+   "url": "https://www.instagram.com/reel/DhXYaWgIznz/",
+   "posted": "2026-12-25T08:50:03+00:00",
+   "thumb": "t/18657771877024829.jpg"
   }
  ],
  "best": {
   "title": "AI Builds AI",
-  "views": 1024319,
-  "likes": 54940,
+  "views": 1024515,
+  "likes": 54953,
   "comments": 418,
   "shares": 39464,
   "url": "https://www.instagram.com/reel/DhQLnc5oQFX/",
@@ -122,8 +122,8 @@
   "thumb": "t/18150607171591712.jpg"
  },
  "week": {
-  "reels": 13,
-  "views": 3127746
+  "reels": 12,
+  "views": 3130113
  },
- "at": "2026-12-28T19:49:15+00:00"
+ "at": "2026-12-28T20:04:18+00:00"
 }
