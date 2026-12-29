@@ -1,6 +1,6 @@
 {
- "followers": 200119,
- "gain": 3110,
+ "followers": 200152,
+ "gain": 3143,
  "since": null,
  "days": [
   {
@@ -32,9 +32,19 @@
  "reels": [
   {
    "title": "Tamil Creator",
-   "views": 750,
-   "likes": 48,
-   "comments": 2,
+   "views": 1571,
+   "likes": 39,
+   "comments": 7,
+   "shares": 0,
+   "url": "https://www.instagram.com/reel/DhiRrruIBSx/",
+   "posted": "2026-12-29T14:20:49+00:00",
+   "thumb": "t/18429430153086519.jpg"
+  },
+  {
+   "title": "Tamil Creator",
+   "views": 4210,
+   "likes": 223,
+   "comments": 16,
    "shares": 0,
    "url": "https://www.instagram.com/reel/DhiQYiIoy_4/",
    "posted": "2026-12-29T14:14:10+00:00",
@@ -42,9 +52,9 @@
   },
   {
    "title": "AI Stylist",
-   "views": 261753,
-   "likes": 5971,
-   "comments": 3621,
+   "views": 262361,
+   "likes": 5985,
+   "comments": 3633,
    "shares": 7886,
    "url": "https://www.instagram.com/reel/DhfWqvVRlUs/",
    "posted": "2026-12-28T11:10:08+00:00",
@@ -52,18 +62,18 @@
   },
   {
    "title": "Earn With AI",
-   "views": 393452,
-   "likes": 11003,
-   "comments": 3572,
-   "shares": 8078,
+   "views": 393822,
+   "likes": 11014,
+   "comments": 3579,
+   "shares": 8160,
    "url": "https://www.instagram.com/reel/DhcvyX4xpCN/",
    "posted": "2026-12-27T11:06:35+00:00",
    "thumb": "t/18396229711237726.jpg"
   },
   {
    "title": "Responsible AI",
-   "views": 378926,
-   "likes": 6135,
+   "views": 379049,
+   "likes": 6138,
    "comments": 42,
    "shares": 12797,
    "url": "https://www.instagram.com/reel/DhalUCZIpL9/",
@@ -72,8 +82,8 @@
   },
   {
    "title": "AI Agents",
-   "views": 154171,
-   "likes": 5208,
+   "views": 154292,
+   "likes": 5211,
    "comments": 2711,
    "shares": 2344,
    "url": "https://www.instagram.com/reel/DhaMMUTIaWf/",
@@ -82,7 +92,7 @@
   },
   {
    "title": "Kardashevscale",
-   "views": 58170,
+   "views": 58212,
    "likes": 1580,
    "comments": 116,
    "shares": 629,
@@ -92,29 +102,19 @@
   },
   {
    "title": "AI wedding",
-   "views": 754685,
-   "likes": 31015,
+   "views": 754817,
+   "likes": 31017,
    "comments": 451,
    "shares": 50701,
    "url": "https://www.instagram.com/reel/DhVP7HQI0-m/",
    "posted": "2026-12-24T13:13:40+00:00",
    "thumb": "t/18032786471696812.jpg"
-  },
-  {
-   "title": "Humanoid Robots",
-   "views": 189866,
-   "likes": 9400,
-   "comments": 134,
-   "shares": 6961,
-   "url": "https://www.instagram.com/reel/DhS41XBIOZN/",
-   "posted": "2026-12-23T15:13:17+00:00",
-   "thumb": "t/18140385265823189.jpg"
   }
  ],
  "best": {
   "title": "AI wedding",
-  "views": 754685,
-  "likes": 31015,
+  "views": 754817,
+  "likes": 31017,
   "comments": 451,
   "shares": 50701,
   "url": "https://www.instagram.com/reel/DhVP7HQI0-m/",
@@ -122,8 +122,8 @@
   "thumb": "t/18032786471696812.jpg"
  },
  "week": {
-  "reels": 8,
-  "views": 2191773
+  "reels": 9,
+  "views": 2198275
  },
- "at": "2026-12-29T14:18:02+00:00"
+ "at": "2026-12-29T14:33:06+00:00"
 }
