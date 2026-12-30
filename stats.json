@@ -1,6 +1,6 @@
 {
- "followers": 201607,
- "gain": 0,
+ "followers": 201613,
+ "gain": 6,
  "since": null,
  "days": [
   {
@@ -32,7 +32,7 @@
  "reels": [
   {
    "title": "Tamil Creator",
-   "views": 15833,
+   "views": 15907,
    "likes": 330,
    "comments": 42,
    "shares": 15,
@@ -42,8 +42,8 @@
   },
   {
    "title": "Tamil Creator",
-   "views": 40018,
-   "likes": 1751,
+   "views": 40168,
+   "likes": 1757,
    "comments": 125,
    "shares": 87,
    "url": "https://www.instagram.com/reel/DhiQYiIoy_4/",
@@ -52,19 +52,19 @@
   },
   {
    "title": "AI Stylist",
-   "views": 274534,
-   "likes": 6266,
+   "views": 274634,
+   "likes": 6267,
    "comments": 3812,
-   "shares": 8419,
+   "shares": 8411,
    "url": "https://www.instagram.com/reel/DhfWqvVRlUs/",
    "posted": "2026-12-28T11:10:08+00:00",
    "thumb": "t/18238547272322104.jpg"
   },
   {
    "title": "Earn With AI",
-   "views": 404488,
-   "likes": 11301,
-   "comments": 3713,
+   "views": 404621,
+   "likes": 11304,
+   "comments": 3715,
    "shares": 8403,
    "url": "https://www.instagram.com/reel/DhcvyX4xpCN/",
    "posted": "2026-12-27T11:06:35+00:00",
@@ -72,7 +72,7 @@
   },
   {
    "title": "Responsible AI",
-   "views": 381828,
+   "views": 381845,
    "likes": 6177,
    "comments": 42,
    "shares": 12838,
@@ -82,18 +82,18 @@
   },
   {
    "title": "AI Agents",
-   "views": 157988,
-   "likes": 5300,
-   "comments": 2782,
-   "shares": 2395,
+   "views": 158032,
+   "likes": 5301,
+   "comments": 2783,
+   "shares": 2396,
    "url": "https://www.instagram.com/reel/DhaMMUTIaWf/",
    "posted": "2026-12-26T11:08:16+00:00",
    "thumb": "t/18148529314611396.jpg"
   },
   {
    "title": "Kardashevscale",
-   "views": 59665,
-   "likes": 1607,
+   "views": 59681,
+   "likes": 1608,
    "comments": 117,
    "shares": 653,
    "url": "https://www.instagram.com/reel/DhXYaWgIznz/",
@@ -102,8 +102,8 @@
   },
   {
    "title": "AI wedding",
-   "views": 759206,
-   "likes": 31151,
+   "views": 759267,
+   "likes": 31155,
    "comments": 451,
    "shares": 51051,
    "url": "https://www.instagram.com/reel/DhVP7HQI0-m/",
@@ -113,8 +113,8 @@
  ],
  "best": {
   "title": "AI wedding",
-  "views": 759206,
-  "likes": 31151,
+  "views": 759267,
+  "likes": 31155,
   "comments": 451,
   "shares": 51051,
   "url": "https://www.instagram.com/reel/DhVP7HQI0-m/",
@@ -123,7 +123,7 @@
  },
  "week": {
   "reels": 9,
-  "views": 2286301
+  "views": 2286930
  },
- "at": "2026-12-30T00:00:00+00:00"
+ "at": "2026-12-30T00:15:04+00:00"
 }
