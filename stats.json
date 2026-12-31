@@ -1,6 +1,6 @@
 {
- "followers": 208537,
- "gain": 3316,
+ "followers": 208553,
+ "gain": 3332,
  "since": null,
  "days": [
   {
@@ -32,8 +32,8 @@
  "reels": [
   {
    "title": "Tesla Optimus",
-   "views": 50261,
-   "likes": 1951,
+   "views": 51875,
+   "likes": 2019,
    "comments": 45,
    "shares": 1003,
    "url": "https://www.instagram.com/reel/DhnyOvqoZx1/",
@@ -42,9 +42,9 @@
   },
   {
    "title": "Free AI",
-   "views": 159142,
-   "likes": 5022,
-   "comments": 246,
+   "views": 159317,
+   "likes": 5031,
+   "comments": 247,
    "shares": 2991,
    "url": "https://www.instagram.com/reel/DhlZvZzIS2a/",
    "posted": "2026-12-30T19:49:47+00:00",
@@ -52,7 +52,7 @@
   },
   {
    "title": "Robotics Engineering",
-   "views": 90515,
+   "views": 90546,
    "likes": 2621,
    "comments": 357,
    "shares": 1636,
@@ -62,7 +62,7 @@
   },
   {
    "title": "Tamil Creator",
-   "views": 29097,
+   "views": 29106,
    "likes": 541,
    "comments": 61,
    "shares": 20,
@@ -72,7 +72,7 @@
   },
   {
    "title": "Tamil Creator",
-   "views": 61500,
+   "views": 61508,
    "likes": 2438,
    "comments": 147,
    "shares": 123,
@@ -82,9 +82,9 @@
   },
   {
    "title": "AI Stylist",
-   "views": 298689,
-   "likes": 6781,
-   "comments": 4189,
+   "views": 298742,
+   "likes": 6784,
+   "comments": 4191,
    "shares": 9231,
    "url": "https://www.instagram.com/reel/DhfWqvVRlUs/",
    "posted": "2026-12-28T11:10:08+00:00",
@@ -92,8 +92,8 @@
   },
   {
    "title": "Earn With AI",
-   "views": 446853,
-   "likes": 12291,
+   "views": 446941,
+   "likes": 12292,
    "comments": 4106,
    "shares": 9326,
    "url": "https://www.instagram.com/reel/DhcvyX4xpCN/",
@@ -102,7 +102,7 @@
   },
   {
    "title": "Responsible AI",
-   "views": 392256,
+   "views": 392268,
    "likes": 6361,
    "comments": 44,
    "shares": 13065,
@@ -113,8 +113,8 @@
  ],
  "best": {
   "title": "Earn With AI",
-  "views": 446853,
-  "likes": 12291,
+  "views": 446941,
+  "likes": 12292,
   "comments": 4106,
   "shares": 9326,
   "url": "https://www.instagram.com/reel/DhcvyX4xpCN/",
@@ -123,7 +123,7 @@
  },
  "week": {
   "reels": 10,
-  "views": 1767795
+  "views": 1769829
  },
- "at": "2026-12-31T21:20:15+00:00"
+ "at": "2026-12-31T21:35:18+00:00"
 }
