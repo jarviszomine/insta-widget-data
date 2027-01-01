@@ -1,6 +1,6 @@
 {
- "followers": 208837,
- "gain": 187,
+ "followers": 208879,
+ "gain": 229,
  "since": null,
  "days": [
   {
@@ -32,9 +32,9 @@
  "reels": [
   {
    "title": "Tesla Optimus",
-   "views": 83052,
-   "likes": 3444,
-   "comments": 72,
+   "views": 87028,
+   "likes": 3655,
+   "comments": 75,
    "shares": 2447,
    "url": "https://www.instagram.com/reel/DhnyOvqoZx1/",
    "posted": "2026-12-31T18:00:50+00:00",
@@ -42,27 +42,27 @@
   },
   {
    "title": "Free AI",
-   "views": 162210,
-   "likes": 5130,
-   "comments": 252,
-   "shares": 3048,
+   "views": 162536,
+   "likes": 5145,
+   "comments": 253,
+   "shares": 3082,
    "url": "https://www.instagram.com/reel/DhlZvZzIS2a/",
    "posted": "2026-12-30T19:49:47+00:00",
    "thumb": "t/18082946525459349.jpg"
   },
   {
    "title": "Robotics Engineering",
-   "views": 91314,
-   "likes": 2644,
+   "views": 91416,
+   "likes": 2648,
    "comments": 359,
-   "shares": 1648,
+   "shares": 1652,
    "url": "https://www.instagram.com/reel/DhkmZvVoCzN/",
    "posted": "2026-12-30T12:29:46+00:00",
    "thumb": "t/18075058373792273.jpg"
   },
   {
    "title": "Tamil Creator",
-   "views": 29364,
+   "views": 29384,
    "likes": 543,
    "comments": 61,
    "shares": 21,
@@ -72,8 +72,8 @@
   },
   {
    "title": "Tamil Creator",
-   "views": 61794,
-   "likes": 2448,
+   "views": 61825,
+   "likes": 2450,
    "comments": 147,
    "shares": 123,
    "url": "https://www.instagram.com/reel/DhiQYiIoy_4/",
@@ -82,19 +82,19 @@
   },
   {
    "title": "AI Stylist",
-   "views": 299477,
-   "likes": 6806,
+   "views": 299550,
+   "likes": 6808,
    "comments": 4199,
-   "shares": 9243,
+   "shares": 9253,
    "url": "https://www.instagram.com/reel/DhfWqvVRlUs/",
    "posted": "2026-12-28T11:10:08+00:00",
    "thumb": "t/18238547272322104.jpg"
   },
   {
    "title": "Earn With AI",
-   "views": 448637,
-   "likes": 12324,
-   "comments": 4123,
+   "views": 448871,
+   "likes": 12330,
+   "comments": 4127,
    "shares": 9368,
    "url": "https://www.instagram.com/reel/DhcvyX4xpCN/",
    "posted": "2026-12-27T11:06:35+00:00",
@@ -102,7 +102,7 @@
   },
   {
    "title": "Responsible AI",
-   "views": 392488,
+   "views": 392528,
    "likes": 6364,
    "comments": 44,
    "shares": 13071,
@@ -113,9 +113,9 @@
  ],
  "best": {
   "title": "Earn With AI",
-  "views": 448637,
-  "likes": 12324,
-  "comments": 4123,
+  "views": 448871,
+  "likes": 12330,
+  "comments": 4127,
   "shares": 9368,
   "url": "https://www.instagram.com/reel/DhcvyX4xpCN/",
   "posted": "2026-12-27T11:06:35+00:00",
@@ -123,7 +123,7 @@
  },
  "week": {
   "reels": 10,
-  "views": 1808861
+  "views": 1813781
  },
- "at": "2027-01-01T02:30:30+00:00"
+ "at": "2027-01-01T02:45:33+00:00"
 }
