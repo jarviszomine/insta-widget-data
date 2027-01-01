@@ -1,12 +1,8 @@
 {
- "followers": 208644,
- "gain": 3423,
+ "followers": 208650,
+ "gain": 0,
  "since": null,
  "days": [
-  {
-   "day": "2026-12-25",
-   "gain": 5556
-  },
   {
    "day": "2026-12-26",
    "gain": 4281
@@ -26,14 +22,18 @@
   {
    "day": "2026-12-30",
    "gain": 3614
+  },
+  {
+   "day": "2026-12-31",
+   "gain": 3429
   }
  ],
  "photo": "1e526625b8s",
  "reels": [
   {
    "title": "Tesla Optimus",
-   "views": 62210,
-   "likes": 2407,
+   "views": 62779,
+   "likes": 2431,
    "comments": 50,
    "shares": 1669,
    "url": "https://www.instagram.com/reel/DhnyOvqoZx1/",
@@ -42,8 +42,8 @@
   },
   {
    "title": "Free AI",
-   "views": 160352,
-   "likes": 5061,
+   "views": 160421,
+   "likes": 5062,
    "comments": 249,
    "shares": 3033,
    "url": "https://www.instagram.com/reel/DhlZvZzIS2a/",
@@ -52,7 +52,7 @@
   },
   {
    "title": "Robotics Engineering",
-   "views": 90838,
+   "views": 90855,
    "likes": 2628,
    "comments": 358,
    "shares": 1645,
@@ -62,7 +62,7 @@
   },
   {
    "title": "Tamil Creator",
-   "views": 29196,
+   "views": 29200,
    "likes": 542,
    "comments": 61,
    "shares": 20,
@@ -72,7 +72,7 @@
   },
   {
    "title": "Tamil Creator",
-   "views": 61655,
+   "views": 61658,
    "likes": 2445,
    "comments": 147,
    "shares": 123,
@@ -82,7 +82,7 @@
   },
   {
    "title": "AI Stylist",
-   "views": 299022,
+   "views": 299035,
    "likes": 6793,
    "comments": 4196,
    "shares": 9240,
@@ -92,7 +92,7 @@
   },
   {
    "title": "Earn With AI",
-   "views": 447544,
+   "views": 447569,
    "likes": 12306,
    "comments": 4108,
    "shares": 9349,
@@ -102,7 +102,7 @@
   },
   {
    "title": "Responsible AI",
-   "views": 392355,
+   "views": 392356,
    "likes": 6362,
    "comments": 44,
    "shares": 13067,
@@ -113,7 +113,7 @@
  ],
  "best": {
   "title": "Earn With AI",
-  "views": 447544,
+  "views": 447569,
   "likes": 12306,
   "comments": 4108,
   "shares": 9349,
@@ -123,7 +123,7 @@
  },
  "week": {
   "reels": 10,
-  "views": 1783006
+  "views": 1783732
  },
- "at": "2026-12-31T23:50:44+00:00"
+ "at": "2027-01-01T00:00:00+00:00"
 }
