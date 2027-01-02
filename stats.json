@@ -1,6 +1,6 @@
 {
- "followers": 211870,
- "gain": 0,
+ "followers": 211884,
+ "gain": 14,
  "since": null,
  "days": [
   {
@@ -32,8 +32,8 @@
  "reels": [
   {
    "title": "Tesla Optimus",
-   "views": 272925,
-   "likes": 12221,
+   "views": 273078,
+   "likes": 12227,
    "comments": 229,
    "shares": 10339,
    "url": "https://www.instagram.com/reel/DhnyOvqoZx1/",
@@ -42,8 +42,8 @@
   },
   {
    "title": "Free AI",
-   "views": 179749,
-   "likes": 5730,
+   "views": 179821,
+   "likes": 5733,
    "comments": 281,
    "shares": 3517,
    "url": "https://www.instagram.com/reel/DhlZvZzIS2a/",
@@ -52,8 +52,8 @@
   },
   {
    "title": "Robotics Engineering",
-   "views": 98096,
-   "likes": 2864,
+   "views": 98130,
+   "likes": 2865,
    "comments": 391,
    "shares": 1805,
    "url": "https://www.instagram.com/reel/DhkmZvVoCzN/",
@@ -62,7 +62,7 @@
   },
   {
    "title": "Tamil Creator",
-   "views": 31490,
+   "views": 31493,
    "likes": 584,
    "comments": 62,
    "shares": 21,
@@ -72,7 +72,7 @@
   },
   {
    "title": "Tamil Creator",
-   "views": 64304,
+   "views": 64317,
    "likes": 2526,
    "comments": 148,
    "shares": 126,
@@ -82,8 +82,8 @@
   },
   {
    "title": "AI Stylist",
-   "views": 306441,
-   "likes": 6984,
+   "views": 306468,
+   "likes": 6986,
    "comments": 4289,
    "shares": 9417,
    "url": "https://www.instagram.com/reel/DhfWqvVRlUs/",
@@ -92,8 +92,8 @@
   },
   {
    "title": "Earn With AI",
-   "views": 469547,
-   "likes": 12892,
+   "views": 469655,
+   "likes": 12893,
    "comments": 4334,
    "shares": 9798,
    "url": "https://www.instagram.com/reel/DhcvyX4xpCN/",
@@ -102,7 +102,7 @@
   },
   {
    "title": "Responsible AI",
-   "views": 395765,
+   "views": 395769,
    "likes": 6425,
    "comments": 44,
    "shares": 13127,
@@ -113,8 +113,8 @@
  ],
  "best": {
   "title": "Earn With AI",
-  "views": 469547,
-  "likes": 12892,
+  "views": 469655,
+  "likes": 12893,
   "comments": 4334,
   "shares": 9798,
   "url": "https://www.instagram.com/reel/DhcvyX4xpCN/",
@@ -123,7 +123,7 @@
  },
  "week": {
   "reels": 9,
-  "views": 2000412
+  "views": 2000864
  },
- "at": "2027-01-02T00:00:00+00:00"
+ "at": "2027-01-02T00:15:03+00:00"
 }
